@@ -13,13 +13,6 @@
       
 # ภาพประกอบโปรเจกต์
 
-      1. ไฟล์แสดงการพัฒนาเว็บไซต์โดยใช้ HTML
-![BSSW01.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW01.jpg)
-
-      2. ไฟล์แสดงการพัฒนาเว็บไซต์โดยใช้ CSS
-![BSSW03.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW03.jpg)
-
-      3. หน้าตาของเว็บไซต์
-![BSSW02.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW02.jpg)
+      หน้าตาของเว็บไซต์
 ![BSSW04.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW04.jpg)
-![BSSW05.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW05.jpg)
+
