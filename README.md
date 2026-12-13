@@ -14,5 +14,3 @@
 # ภาพประกอบโปรเจกต์
 
       หน้าตาของเว็บไซต์
-![BSSW04.jpg](https://github.com/kunanonsurasorn/basic_short_stories_website/blob/main/BSSW04.jpg)
-
